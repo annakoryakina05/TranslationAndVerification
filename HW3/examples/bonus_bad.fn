@@ -1,0 +1,5 @@
+f(a: int[]) returns r: int uses x, y {
+  x = 1;
+  x = a;
+  r = 0;
+}
