@@ -1,0 +1,32 @@
+==================== IR до оптимизаций ====================
+function dead(x: int) -> (r: int)
+  locals: unused: int, tmp: int, k: int
+  entry:    ; entry
+    t1 = x * x
+    unused = t1 + 17
+    tmp = x + 1
+    k = tmp * 2
+    r = x - 1
+    tmp = 5
+    ret r
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function dead(x: int) -> (r: int)
+  locals: unused: int, tmp: int, k: int
+  entry:    ; entry
+    r = x - 1
+    ret r
+
+==================== Срабатывания проходов ====================
+  dead            constprop=0  algebra=1  cse=0  dce=5  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+dead            инструкций                 7       2
+                блоков                     1       1
+                временных                  1       0
+                макс. живых врем.          1       0
+                цветов (регистров)         1       0
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function dead: временных нет

@@ -1,0 +1,50 @@
+function maxOf(a: int[]) -> (m: int)
+  locals: i: int
+  entry:    ; entry
+    m = load a, 0
+    i = 1
+    goto L1_while
+  L1_while:    ; preds: entry, L5_endif
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t4 = t3 > m
+    if t4 goto L4_then else L5_endif
+  L4_then:    ; preds: L2_body
+    m = load a, i
+    goto L5_endif
+  L5_endif:    ; preds: L2_body, L4_then
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret m
+
+function doubled(a: int[]) -> (b: int[])
+  locals: i: int
+  entry:    ; entry
+    b = a
+    i = 0
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t7 = t3 + t3
+    b = astore b, i, t7
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret b
+
+function swap01(a: int[]) -> (b: int[])
+  locals: t: int
+  entry:    ; entry
+    t = load a, 0
+    t1 = load a, 1
+    b = astore a, 0, t1
+    b = astore b, 1, t
+    ret b

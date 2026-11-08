@@ -1,0 +1,27 @@
+digraph "branches" {
+  node [shape=record, fontname="monospace", fontsize=10];
+  "entry" [label="{entry:|r = x\lt2 = x \> 0\lif t2 goto L6_rhs else L5_endif\l}"];
+  "entry" -> "L6_rhs" [label="T"];
+  "entry" -> "L5_endif" [label="F"];
+  "L6_rhs" [label="{L6_rhs:|t3 = x \< 100\lif t3 goto L4_then else L5_endif\l}"];
+  "L6_rhs" -> "L4_then" [label="T"];
+  "L6_rhs" -> "L5_endif" [label="F"];
+  "L4_then" [label="{L4_then:|r = r + 1\lgoto L5_endif\l}"];
+  "L4_then" -> "L5_endif";
+  "L5_endif" [label="{L5_endif:|t4 = x \< 0\lif t4 goto L7_then else L10_rhs\l}"];
+  "L5_endif" -> "L7_then" [label="T"];
+  "L5_endif" -> "L10_rhs" [label="F"];
+  "L10_rhs" [label="{L10_rhs:|t5 = x \> 50\lif t5 goto L7_then else L9_else\l}"];
+  "L10_rhs" -> "L7_then" [label="T"];
+  "L10_rhs" -> "L9_else" [label="F"];
+  "L7_then" [label="{L7_then:|r = r - 1\lgoto L8_endif\l}"];
+  "L7_then" -> "L8_endif";
+  "L9_else" [label="{L9_else:|r = r + 2\lgoto L8_endif\l}"];
+  "L9_else" -> "L8_endif";
+  "L8_endif" [label="{L8_endif:|t6 = x == 7\lif t6 goto L12_endif else L11_then\l}"];
+  "L8_endif" -> "L12_endif" [label="T"];
+  "L8_endif" -> "L11_then" [label="F"];
+  "L11_then" [label="{L11_then:|r = r + r\lgoto L12_endif\l}"];
+  "L11_then" -> "L12_endif";
+  "L12_endif" [label="{L12_endif:|ret r\l}"];
+}

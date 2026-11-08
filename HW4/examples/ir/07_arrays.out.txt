@@ -1,0 +1,144 @@
+==================== IR до оптимизаций ====================
+function maxOf(a: int[]) -> (m: int)
+  locals: i: int
+  entry:    ; entry
+    m = load a, 0
+    i = 1
+    goto L1_while
+  L1_while:    ; preds: entry, L5_endif
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t4 = t3 > m
+    if t4 goto L4_then else L5_endif
+  L4_then:    ; preds: L2_body
+    m = load a, i
+    goto L5_endif
+  L5_endif:    ; preds: L2_body, L4_then
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret m
+
+function doubled(a: int[]) -> (b: int[])
+  locals: i: int
+  entry:    ; entry
+    b = a
+    i = 0
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t4 = t3 * 2
+    t5 = load a, i
+    t6 = t5 * 0
+    t7 = t4 + t6
+    b = astore b, i, t7
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret b
+
+function swap01(a: int[]) -> (b: int[])
+  locals: t: int
+  entry:    ; entry
+    b = a
+    t = load b, 0
+    t1 = load b, 1
+    b = astore b, 0, t1
+    b = astore b, 1, t
+    ret b
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function maxOf(a: int[]) -> (m: int)
+  locals: i: int
+  entry:    ; entry
+    m = load a, 0
+    i = 1
+    goto L1_while
+  L1_while:    ; preds: entry, L5_endif
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t4 = t3 > m
+    if t4 goto L4_then else L5_endif
+  L4_then:    ; preds: L2_body
+    m = load a, i
+    goto L5_endif
+  L5_endif:    ; preds: L2_body, L4_then
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret m
+
+function doubled(a: int[]) -> (b: int[])
+  locals: i: int
+  entry:    ; entry
+    b = a
+    i = 0
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = len a
+    t2 = i < t1
+    if t2 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t3 = load a, i
+    t7 = t3 + t3
+    b = astore b, i, t7
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret b
+
+function swap01(a: int[]) -> (b: int[])
+  locals: t: int
+  entry:    ; entry
+    t = load a, 0
+    t1 = load a, 1
+    b = astore a, 0, t1
+    b = astore b, 1, t
+    ret b
+
+==================== Срабатывания проходов ====================
+  maxOf           constprop=0  algebra=0  cse=0  dce=0  cleanup=0
+  doubled         constprop=1  algebra=3  cse=1  dce=3  cleanup=0
+  swap01          constprop=3  algebra=0  cse=0  dce=1  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+maxOf           инструкций                14      14
+                блоков                     6       6
+                временных                  4       4
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+doubled         инструкций                15      12
+                блоков                     4       4
+                временных                  7       4
+                макс. живых врем.          2       1
+                цветов (регистров)         2       1
+swap01          инструкций                 6       5
+                блоков                     1       1
+                временных                  1       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function maxOf: 4 временные, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t3    -> r0   конфликты: —
+  t4    -> r0   конфликты: —
+function doubled: 4 временные, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t3    -> r0   конфликты: —
+  t7    -> r0   конфликты: —
+function swap01: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —

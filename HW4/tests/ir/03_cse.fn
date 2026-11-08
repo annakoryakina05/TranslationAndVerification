@@ -1,0 +1,16 @@
+// Common subexpressions inside a basic block
+cse(a: int, b: int, c: int) returns r: int, s: int uses x, y {
+  x = (a + b) * c;
+  y = (b + a) * c + (a + b);
+  r = x + y;
+  s = (a + b) - (a + b) * c;
+}
+
+// after p changes, p + b must be computed again (the old value is stale)
+cseKill(a: int, b: int) returns r: int uses p, x, y {
+  p = a;
+  x = p + b;
+  p = 7;
+  y = p + b;
+  r = x * 10 + y;
+}

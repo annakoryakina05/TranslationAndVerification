@@ -1,0 +1,18 @@
+function poly(a: int, b: int, c: int, d: int) -> (r: int)
+  entry:    ; entry
+    t1 = a + b
+    t2 = c + d
+    t3 = t1 * t2
+    t4 = a - b
+    t5 = c - d
+    t6 = t4 * t5
+    t7 = t3 - t6
+    t8 = a * c
+    t9 = b * d
+    t10 = t8 - t9
+    t11 = a * d
+    t12 = b * c
+    t13 = t11 + t12
+    t14 = t10 * t13
+    r = t7 + t14
+    ret r

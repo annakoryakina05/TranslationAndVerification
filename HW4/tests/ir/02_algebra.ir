@@ -1,0 +1,14 @@
+function algebra(x: int, y: int) -> (r: int)
+  locals: a: int, b: int, c: int, d: int, e: int, f: int
+  entry:    ; entry
+    d = neg x
+    t3 = x + x
+    t5 = t3 + y
+    e = t5 - d
+    t8 = neg y
+    f = x + t8
+    t10 = x + y
+    t11 = t10 + d
+    t12 = t11 + e
+    r = t12 + f
+    ret r

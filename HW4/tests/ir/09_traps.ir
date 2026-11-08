@@ -1,0 +1,20 @@
+function divZero(x: int) -> (r: int)
+  locals: z: int
+  entry:    ; entry
+    r = x / 0
+    ret r
+
+function oob(a: int[], i: int) -> (r: int)
+  locals: unused: int
+  entry:    ; entry
+    unused = load a, i
+    ret 1
+
+function checked(x: int) -> (r: int)
+  entry:    ; entry
+    t1 = x != 3
+    if t1 goto L1_assert_ok else L2_assert_fail
+  L2_assert_fail:    ; preds: entry
+    trap "assert нарушен (13:3)"
+  L1_assert_ok:    ; preds: entry
+    ret x

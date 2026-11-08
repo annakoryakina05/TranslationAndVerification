@@ -1,0 +1,57 @@
+==================== IR до оптимизаций ====================
+function gcd(x: int, y: int) -> (r: int)
+  locals: a: int, b: int
+  entry:    ; entry
+    a = x
+    b = y
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = b != 0
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t2 = a / b
+    t3 = t2 * b
+    r = a - t3
+    a = b
+    b = r
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    r = a
+    ret r
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function gcd(x: int, y: int) -> (r: int)
+  locals: a: int, b: int
+  entry:    ; entry
+    a = x
+    b = y
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = b != 0
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    t2 = a / b
+    t3 = t2 * b
+    r = a - t3
+    a = b
+    b = r
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret a
+
+==================== Срабатывания проходов ====================
+  gcd             constprop=1  algebra=0  cse=0  dce=1  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+gcd             инструкций                13      12
+                блоков                     4       4
+                временных                  3       3
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function gcd: 3 временные, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t3    -> r0   конфликты: —

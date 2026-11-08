@@ -1,0 +1,15 @@
+// Calls, recursion, several return values, assert
+fact(n: int) returns r: int {
+  if (n <= 1) r = 1; else r = n * fact(n - 1);
+}
+
+divmod(a: int, b: int) requires b > 0 returns q: int, m: int {
+  q = a / b;
+  m = a - q * b;
+}
+
+useAll(x: int) returns s: int uses q, m {
+  q, m = divmod(x * x + 1, 7);
+  assert m >= 0 - 6 and m < 7;
+  s = fact(3) + q + m;
+}

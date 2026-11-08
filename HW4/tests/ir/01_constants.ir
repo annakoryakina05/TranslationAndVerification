@@ -1,0 +1,5 @@
+function consts(x: int) -> (r: int)
+  locals: a: int, b: int, c: int
+  entry:    ; entry
+    r = x + 21
+    ret r

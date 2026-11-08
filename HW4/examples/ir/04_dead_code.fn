@@ -1,0 +1,8 @@
+// Dead code: values that are computed but never used
+dead(x: int) returns r: int uses unused, tmp, k {
+  unused = x * x + 17;
+  tmp = x + 1;
+  k = tmp * 2;
+  r = x - 1;
+  tmp = 5;
+}

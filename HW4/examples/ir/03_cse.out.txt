@@ -1,0 +1,70 @@
+==================== IR до оптимизаций ====================
+function cse(a: int, b: int, c: int) -> (r: int, s: int)
+  locals: x: int, y: int
+  entry:    ; entry
+    t1 = a + b
+    x = t1 * c
+    t2 = b + a
+    t3 = t2 * c
+    t4 = a + b
+    y = t3 + t4
+    r = x + y
+    t5 = a + b
+    t6 = a + b
+    t7 = t6 * c
+    s = t5 - t7
+    ret r, s
+
+function cseKill(a: int, b: int) -> (r: int)
+  locals: p: int, x: int, y: int
+  entry:    ; entry
+    p = a
+    x = p + b
+    p = 7
+    y = p + b
+    t1 = x * 10
+    r = t1 + y
+    ret r
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function cse(a: int, b: int, c: int) -> (r: int, s: int)
+  locals: x: int, y: int
+  entry:    ; entry
+    t1 = a + b
+    x = t1 * c
+    y = x + t1
+    r = x + y
+    s = t1 - x
+    ret r, s
+
+function cseKill(a: int, b: int) -> (r: int)
+  locals: p: int, x: int, y: int
+  entry:    ; entry
+    x = a + b
+    y = 7 + b
+    t1 = x * 10
+    r = t1 + y
+    ret r
+
+==================== Срабатывания проходов ====================
+  cse             constprop=6  algebra=0  cse=6  dce=6  cleanup=0
+  cseKill         constprop=2  algebra=0  cse=0  dce=2  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+cse             инструкций                12       6
+                блоков                     1       1
+                временных                  7       1
+                макс. живых врем.          2       1
+                цветов (регистров)         2       1
+cseKill         инструкций                 7       5
+                блоков                     1       1
+                временных                  1       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function cse: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+function cseKill: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —

@@ -1,0 +1,51 @@
+function branches(x: int) -> (r: int)
+  locals: debug: int
+  entry:    ; entry
+    r = x
+    t2 = x > 0
+    if t2 goto L6_rhs else L5_endif
+  L6_rhs:    ; preds: entry
+    t3 = x < 100
+    if t3 goto L4_then else L5_endif
+  L4_then:    ; preds: L6_rhs
+    r = r + 1
+    goto L5_endif
+  L5_endif:    ; preds: entry, L6_rhs, L4_then
+    t4 = x < 0
+    if t4 goto L7_then else L10_rhs
+  L10_rhs:    ; preds: L5_endif
+    t5 = x > 50
+    if t5 goto L7_then else L9_else
+  L7_then:    ; preds: L5_endif, L10_rhs
+    r = r - 1
+    goto L8_endif
+  L9_else:    ; preds: L10_rhs
+    r = r + 2
+    goto L8_endif
+  L8_endif:    ; preds: L7_then, L9_else
+    t6 = x == 7
+    if t6 goto L12_endif else L11_then
+  L11_then:    ; preds: L8_endif
+    r = r + r
+    goto L12_endif
+  L12_endif:    ; preds: L8_endif, L11_then
+    ret r
+
+function sign(x: int) -> (s: int)
+  entry:    ; entry
+    t1 = x > 0
+    if t1 goto L1_then else L3_else
+  L1_then:    ; preds: entry
+    s = 1
+    goto L2_endif
+  L3_else:    ; preds: entry
+    t2 = x < 0
+    if t2 goto L4_then else L6_else
+  L4_then:    ; preds: L3_else
+    s = -1
+    goto L2_endif
+  L6_else:    ; preds: L3_else
+    s = 0
+    goto L2_endif
+  L2_endif:    ; preds: L1_then, L4_then, L6_else
+    ret s

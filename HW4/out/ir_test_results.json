@@ -1,0 +1,2284 @@
+[
+ {
+  "group": "lowering",
+  "name": "01_constants.fn:consts",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "02_algebra.fn:algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "03_cse.fn:cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "03_cse.fn:cseKill",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "04_dead_code.fn:dead",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "05_branches.fn:branches",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "05_branches.fn:sign",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "06_loops.fn:sumSquares",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 1"
+ },
+ {
+  "group": "lowering",
+  "name": "06_loops.fn:power",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 2"
+ },
+ {
+  "group": "lowering",
+  "name": "06_loops.fn:gcd",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "07_arrays.fn:maxOf",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "07_arrays.fn:doubled",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "07_arrays.fn:swap01",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "08_calls.fn:fact",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 1"
+ },
+ {
+  "group": "lowering",
+  "name": "08_calls.fn:divmod",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "08_calls.fn:useAll",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "09_traps.fn:divZero",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "09_traps.fn:oob",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "09_traps.fn:checked",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "10_pressure.fn:poly",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "01_gcd_explicit.fn:gcd",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 19"
+ },
+ {
+  "group": "lowering",
+  "name": "02_arrays.fn:incAll",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "02_arrays.fn:first",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "03_tuple.fn:divmod",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "03_tuple.fn:useDivmod",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "04_formulas.fn:square",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "04_formulas.fn:findMax",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "05_recursion_order.fn:isEven",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 14"
+ },
+ {
+  "group": "lowering",
+  "name": "05_recursion_order.fn:isOdd",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 10"
+ },
+ {
+  "group": "lowering",
+  "name": "05_recursion_order.fn:fact",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "без ответа (бесконечный цикл/рекурсия): 2"
+ },
+ {
+  "group": "lowering",
+  "name": "06_inference.fn:sum",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "06_inference.fn:chain",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "06_inference.fn:pair",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "06_inference.fn:usePair",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "07_scopes.fn:f",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "08_literals.fn:limits",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "09_names.fn:x",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "09_names.fn:g",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "lowering",
+  "name": "10_array_locals_flag.fn:rev",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_constants.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_algebra.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_cse.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_dead_code.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_branches.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_loops.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_arrays.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_calls.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_traps.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_pressure.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "01_gcd_explicit.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "02_arrays.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "03_tuple.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "04_formulas.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "05_recursion_order.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "06_inference.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "07_scopes.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "08_literals.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "09_names.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все проходы",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: только constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: только algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: только cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: только dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: только cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все, кроме constprop",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все, кроме algebra",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все, кроме cse",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все, кроме dce",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "optimize",
+  "name": "10_array_locals_flag.fn: все, кроме cleanup",
+  "expected": null,
+  "actual": null,
+  "status": "PASS"
+ },
+ {
+  "group": "effect",
+  "name": "constprop: константы свёрнуты (r = x + 21)",
+  "expected": true,
+  "actual": true,
+  "status": "PASS",
+  "detail": [
+   "    r = x + 21",
+   "    ret r"
+  ]
+ },
+ {
+  "group": "effect",
+  "name": "algebra: нет умножений, x*2 -> x+x, 0-x -> neg",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+ },
+ {
+  "group": "effect",
+  "name": "cse: a+b вычисляется один раз",
+  "expected": 1,
+  "actual": 1,
+  "status": "PASS"
+ },
+ {
+  "group": "effect",
+  "name": "dce: остались только r = x - 1 и ret",
+  "expected": 2,
+  "actual": 2,
+  "status": "PASS",
+  "detail": "function dead(x: int) -> (r: int)\n  locals: unused: int, tmp: int, k: int\n  entry:    ; entry\n    r = x - 1\n    ret r\n"
+ },
+ {
+  "group": "effect",
+  "name": "ветвление на debug == 1 свёрнуто, блоков стало меньше",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+ },
+ {
+  "group": "effect",
+  "name": "ловушки не удалены: деление на 0 и load сохранились",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+ },
+ {
+  "group": "effect",
+  "name": "всего инструкций стало меньше",
+  "expected": true,
+  "actual": true,
+  "status": "PASS",
+  "detail": "до: 362, после: 282 (-23%)"
+ },
+ {
+  "group": "cfg",
+  "name": "01_constants.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "02_algebra.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "03_cse.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "04_dead_code.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "05_branches.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "06_loops.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "07_arrays.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "08_calls.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "09_traps.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "10_pressure.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "01_gcd_explicit.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "02_arrays.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "03_tuple.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "04_formulas.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "05_recursion_order.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "06_inference.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "07_scopes.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "08_literals.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "09_names.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "cfg",
+  "name": "10_array_locals_flag.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "01_constants.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "02_algebra.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "03_cse.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "04_dead_code.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "05_branches.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "06_loops.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "07_arrays.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "08_calls.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "09_traps.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "10_pressure.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "01_gcd_explicit.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "02_arrays.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "03_tuple.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "04_formulas.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "05_recursion_order.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "06_inference.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "07_scopes.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "08_literals.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "09_names.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "coloring",
+  "name": "10_array_locals_flag.fn",
+  "expected": [],
+  "actual": [],
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "-O0: IR не меняется",
+  "expected": "function algebra(x: int, y: int) -> (r: int)\n  locals: a: int, b: int, c: int, d: int, e: int, f: int\n  entry:    ; entry\n    a = x + 0\n    b = 1 * y\n    t1 = x * 0\n    t2 = t1 + y\n    c = t2 - y\n    d = 0 - x\n    t3 = x * 2\n    t4 = y / 1\n    t5 = t3 + t4\n    t6 = x / -1\n    e = t5 - t6\n    t7 = x - 0\n    t8 = y * -1\n    f = t7 + t8\n    t9 = a + b\n    t10 = t9 + c\n    t11 = t10 + d\n    t12 = t11 + e\n    r = t12 + f\n    ret r\n",
+  "actual": "function algebra(x: int, y: int) -> (r: int)\n  locals: a: int, b: int, c: int, d: int, e: int, f: int\n  entry:    ; entry\n    a = x + 0\n    b = 1 * y\n    t1 = x * 0\n    t2 = t1 + y\n    c = t2 - y\n    d = 0 - x\n    t3 = x * 2\n    t4 = y / 1\n    t5 = t3 + t4\n    t6 = x / -1\n    e = t5 - t6\n    t7 = x - 0\n    t8 = y * -1\n    f = t7 + t8\n    t9 = a + b\n    t10 = t9 + c\n    t11 = t10 + d\n    t12 = t11 + e\n    r = t12 + f\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "--no-constprop: проход не срабатывает",
+  "expected": 0,
+  "actual": 0,
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "--no-algebra: проход не срабатывает",
+  "expected": 0,
+  "actual": 0,
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "--no-cse: проход не срабатывает",
+  "expected": 0,
+  "actual": 0,
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "--no-dce: проход не срабатывает",
+  "expected": 0,
+  "actual": 0,
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "--no-cleanup: проход не срабатывает",
+  "expected": 0,
+  "actual": 0,
+  "status": "PASS"
+ },
+ {
+  "group": "flags",
+  "name": "только algebra: срабатывает только он",
+  "expected": true,
+  "actual": true,
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "01_constants.fn",
+  "expected": "function consts(x: int) -> (r: int)\n  locals: a: int, b: int, c: int\n  entry:    ; entry\n    r = x + 21\n    ret r\n",
+  "actual": "function consts(x: int) -> (r: int)\n  locals: a: int, b: int, c: int\n  entry:    ; entry\n    r = x + 21\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "02_algebra.fn",
+  "expected": "function algebra(x: int, y: int) -> (r: int)\n  locals: a: int, b: int, c: int, d: int, e: int, f: int\n  entry:    ; entry\n    d = neg x\n    t3 = x + x\n    t5 = t3 + y\n    e = t5 - d\n    t8 = neg y\n    f = x + t8\n    t10 = x + y\n    t11 = t10 + d\n    t12 = t11 + e\n    r = t12 + f\n    ret r\n",
+  "actual": "function algebra(x: int, y: int) -> (r: int)\n  locals: a: int, b: int, c: int, d: int, e: int, f: int\n  entry:    ; entry\n    d = neg x\n    t3 = x + x\n    t5 = t3 + y\n    e = t5 - d\n    t8 = neg y\n    f = x + t8\n    t10 = x + y\n    t11 = t10 + d\n    t12 = t11 + e\n    r = t12 + f\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "03_cse.fn",
+  "expected": "function cse(a: int, b: int, c: int) -> (r: int, s: int)\n  locals: x: int, y: int\n  entry:    ; entry\n    t1 = a + b\n    x = t1 * c\n    y = x + t1\n    r = x + y\n    s = t1 - x\n    ret r, s\n\nfunction cseKill(a: int, b: int) -> (r: int)\n  locals: p: int, x: int, y: int\n  entry:    ; entry\n    x = a + b\n    y = 7 + b\n    t1 = x * 10\n    r = t1 + y\n    ret r\n",
+  "actual": "function cse(a: int, b: int, c: int) -> (r: int, s: int)\n  locals: x: int, y: int\n  entry:    ; entry\n    t1 = a + b\n    x = t1 * c\n    y = x + t1\n    r = x + y\n    s = t1 - x\n    ret r, s\n\nfunction cseKill(a: int, b: int) -> (r: int)\n  locals: p: int, x: int, y: int\n  entry:    ; entry\n    x = a + b\n    y = 7 + b\n    t1 = x * 10\n    r = t1 + y\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "04_dead_code.fn",
+  "expected": "function dead(x: int) -> (r: int)\n  locals: unused: int, tmp: int, k: int\n  entry:    ; entry\n    r = x - 1\n    ret r\n",
+  "actual": "function dead(x: int) -> (r: int)\n  locals: unused: int, tmp: int, k: int\n  entry:    ; entry\n    r = x - 1\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "05_branches.fn",
+  "expected": "function branches(x: int) -> (r: int)\n  locals: debug: int\n  entry:    ; entry\n    r = x\n    t2 = x > 0\n    if t2 goto L6_rhs else L5_endif\n  L6_rhs:    ; preds: entry\n    t3 = x < 100\n    if t3 goto L4_then else L5_endif\n  L4_then:    ; preds: L6_rhs\n    r = r + 1\n    goto L5_endif\n  L5_endif:    ; preds: entry, L6_rhs, L4_then\n    t4 = x < 0\n    if t4 goto L7_then else L10_rhs\n  L10_rhs:    ; preds: L5_endif\n    t5 = x > 50\n    if t5 goto L7_then else L9_else\n  L7_then:    ; preds: L5_endif, L10_rhs\n    r = r - 1\n    goto L8_endif\n  L9_else:    ; preds: L10_rhs\n    r = r + 2\n    goto L8_endif\n  L8_endif:    ; preds: L7_then, L9_else\n    t6 = x == 7\n    if t6 goto L12_endif else L11_then\n  L11_then:    ; preds: L8_endif\n    r = r + r\n    goto L12_endif\n  L12_endif:    ; preds: L8_endif, L11_then\n    ret r\n\nfunction sign(x: int) -> (s: int)\n  entry:    ; entry\n    t1 = x > 0\n    if t1 goto L1_then else L3_else\n  L1_then:    ; preds: entry\n    s = 1\n    goto L2_endif\n  L3_else:    ; preds: entry\n    t2 = x < 0\n    if t2 goto L4_then else L6_else\n  L4_then:    ; preds: L3_else\n    s = -1\n    goto L2_endif\n  L6_else:    ; preds: L3_else\n    s = 0\n    goto L2_endif\n  L2_endif:    ; preds: L1_then, L4_then, L6_else\n    ret s\n",
+  "actual": "function branches(x: int) -> (r: int)\n  locals: debug: int\n  entry:    ; entry\n    r = x\n    t2 = x > 0\n    if t2 goto L6_rhs else L5_endif\n  L6_rhs:    ; preds: entry\n    t3 = x < 100\n    if t3 goto L4_then else L5_endif\n  L4_then:    ; preds: L6_rhs\n    r = r + 1\n    goto L5_endif\n  L5_endif:    ; preds: entry, L6_rhs, L4_then\n    t4 = x < 0\n    if t4 goto L7_then else L10_rhs\n  L10_rhs:    ; preds: L5_endif\n    t5 = x > 50\n    if t5 goto L7_then else L9_else\n  L7_then:    ; preds: L5_endif, L10_rhs\n    r = r - 1\n    goto L8_endif\n  L9_else:    ; preds: L10_rhs\n    r = r + 2\n    goto L8_endif\n  L8_endif:    ; preds: L7_then, L9_else\n    t6 = x == 7\n    if t6 goto L12_endif else L11_then\n  L11_then:    ; preds: L8_endif\n    r = r + r\n    goto L12_endif\n  L12_endif:    ; preds: L8_endif, L11_then\n    ret r\n\nfunction sign(x: int) -> (s: int)\n  entry:    ; entry\n    t1 = x > 0\n    if t1 goto L1_then else L3_else\n  L1_then:    ; preds: entry\n    s = 1\n    goto L2_endif\n  L3_else:    ; preds: entry\n    t2 = x < 0\n    if t2 goto L4_then else L6_else\n  L4_then:    ; preds: L3_else\n    s = -1\n    goto L2_endif\n  L6_else:    ; preds: L3_else\n    s = 0\n    goto L2_endif\n  L2_endif:    ; preds: L1_then, L4_then, L6_else\n    ret s\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "06_loops.fn",
+  "expected": "function sumSquares(n: int) -> (s: int)\n  locals: i: int, sq: int\n  entry:    ; entry\n    s = 0\n    i = 1\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = i <= n\n    if t1 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    sq = i * i\n    s = s + sq\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret s\n\nfunction power(b: int, e: int) -> (p: int)\n  locals: k: int\n  entry:    ; entry\n    p = 1\n    k = 0\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = k < e\n    if t1 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    p = p * b\n    k = k + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret p\n\nfunction gcd(x: int, y: int) -> (r: int)\n  locals: a: int, b: int\n  entry:    ; entry\n    a = x\n    b = y\n    t1 = x < 0\n    if t1 goto L1_then else L2_endif\n  L1_then:    ; preds: entry\n    a = neg a\n    goto L2_endif\n  L2_endif:    ; preds: entry, L1_then\n    t2 = b < 0\n    if t2 goto L3_then else L5_while\n  L3_then:    ; preds: L2_endif\n    b = neg b\n    goto L5_while\n  L5_while:    ; preds: L2_endif, L3_then, L6_body\n    t3 = b != 0\n    if t3 goto L6_body else L7_endwhile\n  L6_body:    ; preds: L5_while\n    t4 = a / b\n    t5 = t4 * b\n    r = a - t5\n    a = b\n    b = r\n    goto L5_while\n  L7_endwhile:    ; preds: L5_while\n    ret a\n",
+  "actual": "function sumSquares(n: int) -> (s: int)\n  locals: i: int, sq: int\n  entry:    ; entry\n    s = 0\n    i = 1\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = i <= n\n    if t1 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    sq = i * i\n    s = s + sq\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret s\n\nfunction power(b: int, e: int) -> (p: int)\n  locals: k: int\n  entry:    ; entry\n    p = 1\n    k = 0\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = k < e\n    if t1 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    p = p * b\n    k = k + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret p\n\nfunction gcd(x: int, y: int) -> (r: int)\n  locals: a: int, b: int\n  entry:    ; entry\n    a = x\n    b = y\n    t1 = x < 0\n    if t1 goto L1_then else L2_endif\n  L1_then:    ; preds: entry\n    a = neg a\n    goto L2_endif\n  L2_endif:    ; preds: entry, L1_then\n    t2 = b < 0\n    if t2 goto L3_then else L5_while\n  L3_then:    ; preds: L2_endif\n    b = neg b\n    goto L5_while\n  L5_while:    ; preds: L2_endif, L3_then, L6_body\n    t3 = b != 0\n    if t3 goto L6_body else L7_endwhile\n  L6_body:    ; preds: L5_while\n    t4 = a / b\n    t5 = t4 * b\n    r = a - t5\n    a = b\n    b = r\n    goto L5_while\n  L7_endwhile:    ; preds: L5_while\n    ret a\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "07_arrays.fn",
+  "expected": "function maxOf(a: int[]) -> (m: int)\n  locals: i: int\n  entry:    ; entry\n    m = load a, 0\n    i = 1\n    goto L1_while\n  L1_while:    ; preds: entry, L5_endif\n    t1 = len a\n    t2 = i < t1\n    if t2 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    t3 = load a, i\n    t4 = t3 > m\n    if t4 goto L4_then else L5_endif\n  L4_then:    ; preds: L2_body\n    m = load a, i\n    goto L5_endif\n  L5_endif:    ; preds: L2_body, L4_then\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret m\n\nfunction doubled(a: int[]) -> (b: int[])\n  locals: i: int\n  entry:    ; entry\n    b = a\n    i = 0\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = len a\n    t2 = i < t1\n    if t2 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    t3 = load a, i\n    t7 = t3 + t3\n    b = astore b, i, t7\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret b\n\nfunction swap01(a: int[]) -> (b: int[])\n  locals: t: int\n  entry:    ; entry\n    t = load a, 0\n    t1 = load a, 1\n    b = astore a, 0, t1\n    b = astore b, 1, t\n    ret b\n",
+  "actual": "function maxOf(a: int[]) -> (m: int)\n  locals: i: int\n  entry:    ; entry\n    m = load a, 0\n    i = 1\n    goto L1_while\n  L1_while:    ; preds: entry, L5_endif\n    t1 = len a\n    t2 = i < t1\n    if t2 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    t3 = load a, i\n    t4 = t3 > m\n    if t4 goto L4_then else L5_endif\n  L4_then:    ; preds: L2_body\n    m = load a, i\n    goto L5_endif\n  L5_endif:    ; preds: L2_body, L4_then\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret m\n\nfunction doubled(a: int[]) -> (b: int[])\n  locals: i: int\n  entry:    ; entry\n    b = a\n    i = 0\n    goto L1_while\n  L1_while:    ; preds: entry, L2_body\n    t1 = len a\n    t2 = i < t1\n    if t2 goto L2_body else L3_endwhile\n  L2_body:    ; preds: L1_while\n    t3 = load a, i\n    t7 = t3 + t3\n    b = astore b, i, t7\n    i = i + 1\n    goto L1_while\n  L3_endwhile:    ; preds: L1_while\n    ret b\n\nfunction swap01(a: int[]) -> (b: int[])\n  locals: t: int\n  entry:    ; entry\n    t = load a, 0\n    t1 = load a, 1\n    b = astore a, 0, t1\n    b = astore b, 1, t\n    ret b\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "08_calls.fn",
+  "expected": "function fact(n: int) -> (r: int)\n  entry:    ; entry\n    t1 = n <= 1\n    if t1 goto L1_then else L3_else\n  L1_then:    ; preds: entry\n    r = 1\n    goto L2_endif\n  L3_else:    ; preds: entry\n    t2 = n - 1\n    t3 = call fact(t2)\n    r = n * t3\n    goto L2_endif\n  L2_endif:    ; preds: L1_then, L3_else\n    ret r\n\nfunction divmod(a: int, b: int) -> (q: int, m: int)\n  entry:    ; entry\n    q = a / b\n    t1 = q * b\n    m = a - t1\n    ret q, m\n\nfunction useAll(x: int) -> (s: int)\n  locals: q: int, m: int\n  entry:    ; entry\n    t1 = x * x\n    t2 = t1 + 1\n    q, m = call divmod(t2, 7)\n    t4 = m >= -6\n    if t4 goto L3_rhs else L2_assert_fail\n  L3_rhs:    ; preds: entry\n    t5 = m < 7\n    if t5 goto L1_assert_ok else L2_assert_fail\n  L2_assert_fail:    ; preds: entry, L3_rhs\n    trap \"assert нарушен (13:3)\"\n  L1_assert_ok:    ; preds: L3_rhs\n    t6 = call fact(3)\n    t7 = t6 + q\n    s = t7 + m\n    ret s\n",
+  "actual": "function fact(n: int) -> (r: int)\n  entry:    ; entry\n    t1 = n <= 1\n    if t1 goto L1_then else L3_else\n  L1_then:    ; preds: entry\n    r = 1\n    goto L2_endif\n  L3_else:    ; preds: entry\n    t2 = n - 1\n    t3 = call fact(t2)\n    r = n * t3\n    goto L2_endif\n  L2_endif:    ; preds: L1_then, L3_else\n    ret r\n\nfunction divmod(a: int, b: int) -> (q: int, m: int)\n  entry:    ; entry\n    q = a / b\n    t1 = q * b\n    m = a - t1\n    ret q, m\n\nfunction useAll(x: int) -> (s: int)\n  locals: q: int, m: int\n  entry:    ; entry\n    t1 = x * x\n    t2 = t1 + 1\n    q, m = call divmod(t2, 7)\n    t4 = m >= -6\n    if t4 goto L3_rhs else L2_assert_fail\n  L3_rhs:    ; preds: entry\n    t5 = m < 7\n    if t5 goto L1_assert_ok else L2_assert_fail\n  L2_assert_fail:    ; preds: entry, L3_rhs\n    trap \"assert нарушен (13:3)\"\n  L1_assert_ok:    ; preds: L3_rhs\n    t6 = call fact(3)\n    t7 = t6 + q\n    s = t7 + m\n    ret s\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "09_traps.fn",
+  "expected": "function divZero(x: int) -> (r: int)\n  locals: z: int\n  entry:    ; entry\n    r = x / 0\n    ret r\n\nfunction oob(a: int[], i: int) -> (r: int)\n  locals: unused: int\n  entry:    ; entry\n    unused = load a, i\n    ret 1\n\nfunction checked(x: int) -> (r: int)\n  entry:    ; entry\n    t1 = x != 3\n    if t1 goto L1_assert_ok else L2_assert_fail\n  L2_assert_fail:    ; preds: entry\n    trap \"assert нарушен (13:3)\"\n  L1_assert_ok:    ; preds: entry\n    ret x\n",
+  "actual": "function divZero(x: int) -> (r: int)\n  locals: z: int\n  entry:    ; entry\n    r = x / 0\n    ret r\n\nfunction oob(a: int[], i: int) -> (r: int)\n  locals: unused: int\n  entry:    ; entry\n    unused = load a, i\n    ret 1\n\nfunction checked(x: int) -> (r: int)\n  entry:    ; entry\n    t1 = x != 3\n    if t1 goto L1_assert_ok else L2_assert_fail\n  L2_assert_fail:    ; preds: entry\n    trap \"assert нарушен (13:3)\"\n  L1_assert_ok:    ; preds: entry\n    ret x\n",
+  "status": "PASS"
+ },
+ {
+  "group": "snapshot",
+  "name": "10_pressure.fn",
+  "expected": "function poly(a: int, b: int, c: int, d: int) -> (r: int)\n  entry:    ; entry\n    t1 = a + b\n    t2 = c + d\n    t3 = t1 * t2\n    t4 = a - b\n    t5 = c - d\n    t6 = t4 * t5\n    t7 = t3 - t6\n    t8 = a * c\n    t9 = b * d\n    t10 = t8 - t9\n    t11 = a * d\n    t12 = b * c\n    t13 = t11 + t12\n    t14 = t10 * t13\n    r = t7 + t14\n    ret r\n",
+  "actual": "function poly(a: int, b: int, c: int, d: int) -> (r: int)\n  entry:    ; entry\n    t1 = a + b\n    t2 = c + d\n    t3 = t1 * t2\n    t4 = a - b\n    t5 = c - d\n    t6 = t4 * t5\n    t7 = t3 - t6\n    t8 = a * c\n    t9 = b * d\n    t10 = t8 - t9\n    t11 = a * d\n    t12 = b * c\n    t13 = t11 + t12\n    t14 = t10 * t13\n    r = t7 + t14\n    ret r\n",
+  "status": "PASS"
+ },
+ {
+  "group": "fuzz",
+  "name": "300 случайных программ: AST == IR -O0 == IR с оптимизациями",
+  "expected": null,
+  "actual": null,
+  "status": "PASS",
+  "detail": "проверено запусков: 1154, из них с ловушкой: 225"
+ }
+]

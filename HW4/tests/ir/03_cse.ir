@@ -1,0 +1,18 @@
+function cse(a: int, b: int, c: int) -> (r: int, s: int)
+  locals: x: int, y: int
+  entry:    ; entry
+    t1 = a + b
+    x = t1 * c
+    y = x + t1
+    r = x + y
+    s = t1 - x
+    ret r, s
+
+function cseKill(a: int, b: int) -> (r: int)
+  locals: p: int, x: int, y: int
+  entry:    ; entry
+    x = a + b
+    y = 7 + b
+    t1 = x * 10
+    r = t1 + y
+    ret r

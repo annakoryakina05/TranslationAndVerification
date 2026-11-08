@@ -1,0 +1,165 @@
+==================== IR до оптимизаций ====================
+function sumSquares(n: int) -> (s: int)
+  locals: i: int, sq: int
+  entry:    ; entry
+    s = 0
+    i = 1
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = i <= n
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    sq = i * i
+    t2 = sq * 1
+    t3 = s + t2
+    s = t3 + 0
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret s
+
+function power(b: int, e: int) -> (p: int)
+  locals: k: int
+  entry:    ; entry
+    p = 1
+    k = 0
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = k < e
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    p = p * b
+    k = k + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret p
+
+function gcd(x: int, y: int) -> (r: int)
+  locals: a: int, b: int
+  entry:    ; entry
+    a = x
+    b = y
+    t1 = a < 0
+    if t1 goto L1_then else L2_endif
+  L1_then:    ; preds: entry
+    a = neg a
+    goto L2_endif
+  L2_endif:    ; preds: entry, L1_then
+    t2 = b < 0
+    if t2 goto L3_then else L4_endif
+  L3_then:    ; preds: L2_endif
+    b = neg b
+    goto L4_endif
+  L4_endif:    ; preds: L2_endif, L3_then
+    goto L5_while
+  L5_while:    ; preds: L4_endif, L6_body
+    t3 = b != 0
+    if t3 goto L6_body else L7_endwhile
+  L6_body:    ; preds: L5_while
+    t4 = a / b
+    t5 = t4 * b
+    r = a - t5
+    a = b
+    b = r
+    goto L5_while
+  L7_endwhile:    ; preds: L5_while
+    r = a
+    ret r
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function sumSquares(n: int) -> (s: int)
+  locals: i: int, sq: int
+  entry:    ; entry
+    s = 0
+    i = 1
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = i <= n
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    sq = i * i
+    s = s + sq
+    i = i + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret s
+
+function power(b: int, e: int) -> (p: int)
+  locals: k: int
+  entry:    ; entry
+    p = 1
+    k = 0
+    goto L1_while
+  L1_while:    ; preds: entry, L2_body
+    t1 = k < e
+    if t1 goto L2_body else L3_endwhile
+  L2_body:    ; preds: L1_while
+    p = p * b
+    k = k + 1
+    goto L1_while
+  L3_endwhile:    ; preds: L1_while
+    ret p
+
+function gcd(x: int, y: int) -> (r: int)
+  locals: a: int, b: int
+  entry:    ; entry
+    a = x
+    b = y
+    t1 = x < 0
+    if t1 goto L1_then else L2_endif
+  L1_then:    ; preds: entry
+    a = neg a
+    goto L2_endif
+  L2_endif:    ; preds: entry, L1_then
+    t2 = b < 0
+    if t2 goto L3_then else L5_while
+  L3_then:    ; preds: L2_endif
+    b = neg b
+    goto L5_while
+  L5_while:    ; preds: L2_endif, L3_then, L6_body
+    t3 = b != 0
+    if t3 goto L6_body else L7_endwhile
+  L6_body:    ; preds: L5_while
+    t4 = a / b
+    t5 = t4 * b
+    r = a - t5
+    a = b
+    b = r
+    goto L5_while
+  L7_endwhile:    ; preds: L5_while
+    ret a
+
+==================== Срабатывания проходов ====================
+  sumSquares      constprop=1  algebra=2  cse=0  dce=2  cleanup=0
+  power           constprop=0  algebra=0  cse=0  dce=0  cleanup=0
+  gcd             constprop=2  algebra=0  cse=0  dce=1  cleanup=3
+
+==================== Метрики ====================
+функция         метрика                   до   после
+sumSquares      инструкций                12      10
+                блоков                     4       4
+                временных                  3       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+power           инструкций                 9       9
+                блоков                     4       4
+                временных                  1       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+gcd             инструкций                21      19
+                блоков                     8       7
+                временных                  5       5
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function sumSquares: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+function power: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+function gcd: 5 временных, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t3    -> r0   конфликты: —
+  t4    -> r0   конфликты: —
+  t5    -> r0   конфликты: —

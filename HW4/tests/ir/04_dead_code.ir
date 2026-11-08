@@ -1,0 +1,5 @@
+function dead(x: int) -> (r: int)
+  locals: unused: int, tmp: int, k: int
+  entry:    ; entry
+    r = x - 1
+    ret r

@@ -1,0 +1,5 @@
+gcd(x: int, y: int) returns r: int uses a, b {
+  a = x; b = y;
+  while (b != 0) { r = a - a / b * b; a = b; b = r; }
+  r = a;
+}
