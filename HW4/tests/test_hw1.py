@@ -1,4 +1,3 @@
-"""unittest-обёртка: python -m unittest discover -s tests -v"""
 import sys
 import unittest
 from pathlib import Path
