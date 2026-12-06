@@ -1,0 +1,36 @@
+-- P09 request/response Kripke graph; no fairness constraints.
+MODULE main
+
+VAR
+  state : {s0, s1, s2, s3};
+
+DEFINE
+  idle  := state = s0;
+  req   := state = s1;
+  ack   := state = s2;
+  error := state = s3;
+
+INIT
+  state = s0
+
+TRANS
+  (state = s0 & next(state) = s1) |
+  (state = s1 & (next(state) = s1 | next(state) = s2)) |
+  (state = s2 & next(state) = s0) |
+  (state = s3 & next(state) = s3)
+
+-- P1-P6 are the same LTL properties checked by Spin.
+LTLSPEC G !error
+LTLSPEC G !(req & ack)
+LTLSPEC G (req -> !idle)
+LTLSPEC G (ack -> !error)
+LTLSPEC G (req -> F ack)
+LTLSPEC G (ack -> F idle)
+
+-- CTL counterparts, plus the P09 response obligation.
+SPEC AG !error
+SPEC AG !(req & ack)
+SPEC AG (req -> !idle)
+SPEC AG (ack -> !error)
+SPEC AG (req -> AF ack)
+SPEC AG (ack -> AF idle)

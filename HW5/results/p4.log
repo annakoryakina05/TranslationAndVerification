@@ -1,0 +1,45 @@
+pan: ltl formula p4
+
+(Spin Version 6.5.2 -- 6 December 2019)
+	+ Partial Order Reduction
+
+Full statespace search for:
+	never claim         	+ (p4)
+	assertion violations	+ (if within scope of claim)
+	acceptance   cycles 	+ (fairness disabled)
+	invalid end states	- (disabled by never claim)
+
+State-vector 28 byte, depth reached 11, errors: 0
+        6 states, stored
+        2 states, matched
+        8 transitions (= stored+matched)
+        0 atomic steps
+hash conflicts:         0 (resolved)
+
+Stats on memory usage (in Megabytes):
+    0.000	equivalent memory usage for states (stored*(State-vector + overhead))
+    0.283	actual memory usage for states
+  128.000	memory used for hash table (-w24)
+    0.534	memory used for DFS stack (-m10000)
+  128.730	total actual memory usage
+
+
+unreached in proctype Protocol
+	request_response.pml:19, state 11, "state = s3"
+	request_response.pml:21, state 15, "-end-"
+	(2 of 15 states)
+unreached in claim p4
+	_spin_nvr.tmp:35, state 10, "-end-"
+	(1 of 10 states)
+
+pan: elapsed time 0 seconds
+ltl p1: [] (! ((state==s3)))
+ltl p2: [] (! (((state==s1)) && ((state==s2))))
+ltl p3: [] ((! ((state==s1))) || (! ((state==s0))))
+ltl p4: [] ((! ((state==s2))) || (! ((state==s3))))
+ltl p5: [] ((! ((state==s1))) || (<> ((state==s2))))
+ltl p6: [] ((! ((state==s2))) || (<> ((state==s0))))
+  the model contains 6 never claims: p6, p5, p4, p3, p2, p1
+  only one claim is used in a verification run
+  choose which one with ./pan -a -N name (defaults to -N p1)
+  or use e.g.: spin -search -ltl p1 request_response.pml
