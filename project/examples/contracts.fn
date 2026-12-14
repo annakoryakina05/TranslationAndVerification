@@ -1,6 +1,6 @@
 positive(x: int) => x >= 0
 
-abs_value(x: int) requires x != -2147483648 returns r: int ensures r >= 0 uses y: int {
+absValue(x: int) requires x != -2147483648 returns r: int ensures r >= 0 uses y: int {
   if (x < 0) {
     y = 0 - x;
   } else {

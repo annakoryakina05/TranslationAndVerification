@@ -1,9 +1,5 @@
 #!/usr/bin/env python3
-"""Bounded example checks for the HW6 Hoare-logic exercises.
-
-These checks catch implementation mistakes on finite ranges. They do not replace
-the symbolic wp calculations and proofs in REPORT.md.
-"""
+"""Bounded checks for the examples in the HW6 Hoare-logic report."""
 
 from itertools import product
 from math import gcd
@@ -32,7 +28,7 @@ def gcd_sub(x, y):
         if a > b:
             a = a - b
         else:
-            # This is the else branch: under a != b it implies b > a.
+            # Under a != b, the else branch means b > a.
             b = b - a
         check(gcd_inv(x, y, a, b), f"gcdSub invariant: x={x}, y={y}, a={a}, b={b}")
         check(0 < a + b < variant_before, "gcdSub variant decreases")
@@ -58,7 +54,7 @@ def count_below(n, k):
         if i < k:
             r = r + 1
         else:
-            # Funny's empty else block {} is executed as Python's pass.
+            # The empty Funny else block {} is represented by pass.
             pass
         i = i + 1
         check(count_inv(n, k, i, r), f"countBelow invariant: n={n}, k={k}, i={i}, r={r}")
@@ -87,7 +83,7 @@ def power(b, e):
 
 
 def vc_count_below(bound=8):
-    """Exhaustively check both guarded body branches on a bounded state set."""
+    """Check both guarded loop-body branches over a bounded state set."""
     then_states = 0
     else_states = 0
     for n, k, i, r in product(
@@ -100,7 +96,7 @@ def vc_count_below(bound=8):
             r2 = r + 1
         else:
             else_states += 1
-            r2 = r  # wp({}, Q) = Q: the empty else leaves state unchanged.
+            r2 = r  # wp({}, Q) = Q: the empty branch does not change r.
         i2 = i + 1
         check(count_inv(n, k, i2, r2), f"countBelow body VC: n={n}, k={k}, i={i}, r={r}")
     check(then_states > 0 and else_states > 0, "both countBelow branches were exercised")
@@ -115,8 +111,8 @@ def main():
     print(f"gcdSub:    OK on {gcd_cases} positive (x, y) pairs")
 
     count_cases = 0
-    for n in range(0, 101):
-        for k in range(0, n + 1):
+    for n in range(101):
+        for k in range(n + 1):
             check(count_below(n, k) == k, f"countBelow result: n={n}, k={k}")
             count_cases += 1
     then_states, else_states = vc_count_below()
@@ -124,7 +120,7 @@ def main():
     print(f"VC countBelow body: OK; then states={then_states}, empty-else states={else_states}")
 
     power_cases = 0
-    for b, e in product(range(-5, 6), range(0, 16)):
+    for b, e in product(range(-5, 6), range(16)):
         check(power(b, e) == b**e, f"power result: b={b}, e={e}")
         power_cases += 1
     print(f"power:     OK on {power_cases} (b, e) pairs")
