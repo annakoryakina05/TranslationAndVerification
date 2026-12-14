@@ -1,0 +1,6 @@
+graph "sumSquares_interference" {
+  node [style=filled, fontname="monospace"];
+  "t1" [label="t1\nr0", fillcolor="#8dd3c7"];
+  "t2" [label="t2\nr0", fillcolor="#8dd3c7"];
+  "t3" [label="t3\nr0", fillcolor="#8dd3c7"];
+}

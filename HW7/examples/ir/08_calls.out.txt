@@ -1,0 +1,122 @@
+==================== IR до оптимизаций ====================
+function fact(n: int) -> (r: int)
+  entry:    ; entry
+    t1 = n <= 1
+    if t1 goto L1_then else L3_else
+  L1_then:    ; preds: entry
+    r = 1
+    goto L2_endif
+  L3_else:    ; preds: entry
+    t2 = n - 1
+    t3 = call fact(t2)
+    r = n * t3
+    goto L2_endif
+  L2_endif:    ; preds: L1_then, L3_else
+    ret r
+
+function divmod(a: int, b: int) -> (q: int, m: int)
+  entry:    ; entry
+    q = a / b
+    t1 = q * b
+    m = a - t1
+    ret q, m
+
+function useAll(x: int) -> (s: int)
+  locals: q: int, m: int
+  entry:    ; entry
+    t1 = x * x
+    t2 = t1 + 1
+    q, m = call divmod(t2, 7)
+    t3 = 0 - 6
+    t4 = m >= t3
+    if t4 goto L3_rhs else L2_assert_fail
+  L3_rhs:    ; preds: entry
+    t5 = m < 7
+    if t5 goto L1_assert_ok else L2_assert_fail
+  L2_assert_fail:    ; preds: entry, L3_rhs
+    trap "assert нарушен (13:3)"
+  L1_assert_ok:    ; preds: L3_rhs
+    t6 = call fact(3)
+    t7 = t6 + q
+    s = t7 + m
+    ret s
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function fact(n: int) -> (r: int)
+  entry:    ; entry
+    t1 = n <= 1
+    if t1 goto L1_then else L3_else
+  L1_then:    ; preds: entry
+    r = 1
+    goto L2_endif
+  L3_else:    ; preds: entry
+    t2 = n - 1
+    t3 = call fact(t2)
+    r = n * t3
+    goto L2_endif
+  L2_endif:    ; preds: L1_then, L3_else
+    ret r
+
+function divmod(a: int, b: int) -> (q: int, m: int)
+  entry:    ; entry
+    q = a / b
+    t1 = q * b
+    m = a - t1
+    ret q, m
+
+function useAll(x: int) -> (s: int)
+  locals: q: int, m: int
+  entry:    ; entry
+    t1 = x * x
+    t2 = t1 + 1
+    q, m = call divmod(t2, 7)
+    t4 = m >= -6
+    if t4 goto L3_rhs else L2_assert_fail
+  L3_rhs:    ; preds: entry
+    t5 = m < 7
+    if t5 goto L1_assert_ok else L2_assert_fail
+  L2_assert_fail:    ; preds: entry, L3_rhs
+    trap "assert нарушен (13:3)"
+  L1_assert_ok:    ; preds: L3_rhs
+    t6 = call fact(3)
+    t7 = t6 + q
+    s = t7 + m
+    ret s
+
+==================== Срабатывания проходов ====================
+  fact            constprop=0  algebra=0  cse=0  dce=0  cleanup=0
+  divmod          constprop=0  algebra=0  cse=0  dce=0  cleanup=0
+  useAll          constprop=2  algebra=0  cse=0  dce=1  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+fact            инструкций                 9       9
+                блоков                     4       4
+                временных                  3       3
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+divmod          инструкций                 4       4
+                блоков                     1       1
+                временных                  1       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+useAll          инструкций                13      12
+                блоков                     4       4
+                временных                  7       6
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function fact: 3 временные, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t3    -> r0   конфликты: —
+function divmod: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+function useAll: 6 временных, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —
+  t2    -> r0   конфликты: —
+  t4    -> r0   конфликты: —
+  t5    -> r0   конфликты: —
+  t6    -> r0   конфликты: —
+  t7    -> r0   конфликты: —

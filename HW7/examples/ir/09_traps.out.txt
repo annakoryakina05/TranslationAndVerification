@@ -1,0 +1,75 @@
+==================== IR до оптимизаций ====================
+function divZero(x: int) -> (r: int)
+  locals: z: int
+  entry:    ; entry
+    z = 0
+    r = x / z
+    ret r
+
+function oob(a: int[], i: int) -> (r: int)
+  locals: unused: int
+  entry:    ; entry
+    unused = load a, i
+    r = 1
+    ret r
+
+function checked(x: int) -> (r: int)
+  entry:    ; entry
+    t1 = x != 3
+    if t1 goto L1_assert_ok else L2_assert_fail
+  L2_assert_fail:    ; preds: entry
+    trap "assert нарушен (13:3)"
+  L1_assert_ok:    ; preds: entry
+    r = x
+    ret r
+
+==================== IR после оптимизаций (constprop, algebra, cse, dce, cleanup) ====================
+function divZero(x: int) -> (r: int)
+  locals: z: int
+  entry:    ; entry
+    r = x / 0
+    ret r
+
+function oob(a: int[], i: int) -> (r: int)
+  locals: unused: int
+  entry:    ; entry
+    unused = load a, i
+    ret 1
+
+function checked(x: int) -> (r: int)
+  entry:    ; entry
+    t1 = x != 3
+    if t1 goto L1_assert_ok else L2_assert_fail
+  L2_assert_fail:    ; preds: entry
+    trap "assert нарушен (13:3)"
+  L1_assert_ok:    ; preds: entry
+    ret x
+
+==================== Срабатывания проходов ====================
+  divZero         constprop=1  algebra=0  cse=0  dce=1  cleanup=0
+  oob             constprop=1  algebra=0  cse=0  dce=1  cleanup=0
+  checked         constprop=1  algebra=0  cse=0  dce=1  cleanup=0
+
+==================== Метрики ====================
+функция         метрика                   до   после
+divZero         инструкций                 3       2
+                блоков                     1       1
+                временных                  0       0
+                макс. живых врем.          0       0
+                цветов (регистров)         0       0
+oob             инструкций                 3       2
+                блоков                     1       1
+                временных                  0       0
+                макс. живых врем.          0       0
+                цветов (регистров)         0       0
+checked         инструкций                 5       4
+                блоков                     3       3
+                временных                  1       1
+                макс. живых врем.          1       1
+                цветов (регистров)         1       1
+
+==================== Граф конфликтов и раскраска (после оптимизаций) ====================
+function divZero: временных нет
+function oob: временных нет
+function checked: 1 временная, 1 цвет, макс. одновременно живых: 1
+  t1    -> r0   конфликты: —

@@ -1,0 +1,15 @@
+// Run-time errors must stay: division by zero, out-of-bounds, failed assert
+divZero(x: int) returns r: int uses z {
+  z = 0;
+  r = x / z;
+}
+
+oob(a: int[], i: int) returns r: int uses unused {
+  unused = a[i];
+  r = 1;
+}
+
+checked(x: int) returns r: int {
+  assert x != 3;
+  r = x;
+}

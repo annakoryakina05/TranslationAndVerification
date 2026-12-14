@@ -1,0 +1,11 @@
+digraph "power" {
+  node [shape=record, fontname="monospace", fontsize=10];
+  "entry" [label="{entry:|p = 1\lk = 0\lgoto L1_while\l}"];
+  "entry" -> "L1_while";
+  "L1_while" [label="{L1_while:|t1 = k \< e\lif t1 goto L2_body else L3_endwhile\l}"];
+  "L1_while" -> "L2_body" [label="T"];
+  "L1_while" -> "L3_endwhile" [label="F"];
+  "L2_body" [label="{L2_body:|p = p * b\lk = k + 1\lgoto L1_while\l}"];
+  "L2_body" -> "L1_while";
+  "L3_endwhile" [label="{L3_endwhile:|ret p\l}"];
+}

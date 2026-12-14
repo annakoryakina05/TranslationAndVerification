@@ -1,0 +1,19 @@
+digraph "gcd" {
+  node [shape=record, fontname="monospace", fontsize=10];
+  "entry" [label="{entry:|a = x\lb = y\lt1 = x \< 0\lif t1 goto L1_then else L2_endif\l}"];
+  "entry" -> "L1_then" [label="T"];
+  "entry" -> "L2_endif" [label="F"];
+  "L1_then" [label="{L1_then:|a = neg a\lgoto L2_endif\l}"];
+  "L1_then" -> "L2_endif";
+  "L2_endif" [label="{L2_endif:|t2 = b \< 0\lif t2 goto L3_then else L5_while\l}"];
+  "L2_endif" -> "L3_then" [label="T"];
+  "L2_endif" -> "L5_while" [label="F"];
+  "L3_then" [label="{L3_then:|b = neg b\lgoto L5_while\l}"];
+  "L3_then" -> "L5_while";
+  "L5_while" [label="{L5_while:|t3 = b != 0\lif t3 goto L6_body else L7_endwhile\l}"];
+  "L5_while" -> "L6_body" [label="T"];
+  "L5_while" -> "L7_endwhile" [label="F"];
+  "L6_body" [label="{L6_body:|t4 = a / b\lt5 = t4 * b\lr = a - t5\la = b\lb = r\lgoto L5_while\l}"];
+  "L6_body" -> "L5_while";
+  "L7_endwhile" [label="{L7_endwhile:|ret a\l}"];
+}

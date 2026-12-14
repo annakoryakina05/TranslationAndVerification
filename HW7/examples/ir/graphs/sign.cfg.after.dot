@@ -1,0 +1,16 @@
+digraph "sign" {
+  node [shape=record, fontname="monospace", fontsize=10];
+  "entry" [label="{entry:|t1 = x \> 0\lif t1 goto L1_then else L3_else\l}"];
+  "entry" -> "L1_then" [label="T"];
+  "entry" -> "L3_else" [label="F"];
+  "L1_then" [label="{L1_then:|s = 1\lgoto L2_endif\l}"];
+  "L1_then" -> "L2_endif";
+  "L3_else" [label="{L3_else:|t2 = x \< 0\lif t2 goto L4_then else L6_else\l}"];
+  "L3_else" -> "L4_then" [label="T"];
+  "L3_else" -> "L6_else" [label="F"];
+  "L4_then" [label="{L4_then:|s = -1\lgoto L2_endif\l}"];
+  "L4_then" -> "L2_endif";
+  "L6_else" [label="{L6_else:|s = 0\lgoto L2_endif\l}"];
+  "L6_else" -> "L2_endif";
+  "L2_endif" [label="{L2_endif:|ret s\l}"];
+}

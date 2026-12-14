@@ -1,0 +1,28 @@
+// Loops: sum of squares, power, gcd
+sumSquares(n: int) returns s: int uses i, sq {
+  s = 0;
+  i = 1;
+  while (i <= n) {
+    sq = i * i;
+    s = s + sq * 1 + 0;
+    i = i + 1;
+  }
+}
+
+power(b: int, e: int) requires e >= 0 returns p: int uses k {
+  p = 1;
+  k = 0;
+  while (k < e) invariant k >= 0 { p = p * b; k = k + 1; }
+}
+
+gcd(x: int, y: int) returns r: int uses a, b {
+  a = x; b = y;
+  if (a < 0) a = -a;
+  if (b < 0) b = -b;
+  while (b != 0) {
+    r = a - a / b * b;
+    a = b;
+    b = r;
+  }
+  r = a;
+}

@@ -1,0 +1,19 @@
+positive(x: int) => x >= 0
+
+abs_value(x: int) requires x != -2147483648 returns r: int ensures r >= 0 uses y: int {
+  if (x < 0) {
+    y = 0 - x;
+  } else {
+    y = x;
+  }
+  r = y;
+  assert r >= 0;
+}
+
+increment(x: int) requires x < 2147483647 returns r: int ensures r > x {
+  r = x + 1;
+}
+
+broken(x: int) returns r: int ensures r > x {
+  r = x;
+}

@@ -1,0 +1,7 @@
+grow() returns size: int uses a: int[], b: int[] {
+  a[0] = 42;
+  b = a;
+  b[3] = 17;
+  size = length(b);
+  assert b[0] == 42 and b[1] == 0 and b[3] == 17;
+}
