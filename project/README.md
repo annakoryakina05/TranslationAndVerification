@@ -6,7 +6,7 @@ Python 3.10+ и JDK 8+ нужны для компиляции. Для решен
 
 ## Быстрый запуск
 
-Находясь в каталоге `HW7`:
+Находясь в каталоге `project`:
 
 ```bash
 python3 -m funny_jvm build examples/gcd.fn -o build
